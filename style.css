@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: purple;
+  font-family: sans-serif;
+}
+
+header {
+  margin-top: 20px;
+}
+
+.navigation-list {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  justify-content: center;
+}
+
+.navigation-link {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.hero-section {
+  margin-top: 200px;
+  color: white;
+  text-align: center;
+}
+
+.contact-info {
+  text-align: start;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 20px;
+  padding-left: 20px;
+  margin-top: 90px;
+  margin-bottom: 20px;
+}
+
+.about-section {
+  background-color: white;
+  padding: 50px 30px;
+}
+
+.about-section h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.about-me {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.my-picture {
+  width: 250px;
+}
+
+.about-me-text {
+  font-size: 20px;
+  font-style: italic;
+}
+
+.company-helped {
+  padding: 40px 60px;
+  text-align: center;
+  background-color: cyan;
+}
+
+.contact-section {
+  padding: 50px 30px;
+}
+
+.contact-section p {
+  color: white;
+}
+
+.form-container {
+  padding: 20px 100px;
+}
+
+.form-container h2 {
+  color: white;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.form-row input {
+  padding: 10px;
+  margin-top: 5px;
+  background-color: white;
+}
+
+.form-label {
+  color: white;
+  font-weight: bold;
+}
+
+.form-textarea {
+  width: 100%;
+  background-color: white;
+}
+
+.submit-message-btn {
+  background-color: blue;
+  border: 2px solid white;
+
+  width: 100%;
+  padding: 10px;
+  color: white;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: blue;
+  color: white;
+  text-align: end;
+  padding: 20px 100px;
+}
